@@ -154,6 +154,7 @@ RUN --mount=target=/root/.cache/pip,type=cache,id=pip-cache \
         -r requirements.txt \
         'websocket-client~=0.56' \
         astor \
+        git+https://github.com/acsone/click-odoo.git@refs/pull/78/head \
         click-odoo-contrib \
         debugpy \
         pydevd-odoo \
