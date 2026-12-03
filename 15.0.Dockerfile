@@ -151,6 +151,7 @@ RUN --mount=target=/var/lib/apt/lists,type=cache,id=apt-lists-${TARGETARCH}-${OD
     && pip install -r requirements.txt \
         'websocket-client~=0.56' \
         astor \
+        git+https://github.com/acsone/click-odoo.git@refs/pull/78/head \
         click-odoo-contrib \
         debugpy \
         pydevd-odoo \
